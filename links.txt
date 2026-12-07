@@ -1,0 +1,13 @@
+# One link per line. Lines starting with # are ignored.
+# Songs and albums can be mixed freely.
+# https://www.youtube.com/watch?v=XXXXXXXXXXX
+# https://music.youtube.com/playlist?list=OLAK5uy_XXXXXXXXXXXXXXXX
+https://youtube.com/playlist?list=OLAK5uy_nc43MhHfperN5ZrIST7rsl0o5NOURZISk&si=qHycdngCrdBMW3zB
+https://youtube.com/playlist?list=PLAKPPAHY4SIKwNBbAcVa48KVUBbh6PHOA&si=RHZI7ldOA4mfIBNB
+https://youtube.com/playlist?list=OLAK5uy_n56GmJ2NUcDeUVOg7P222yaV9XRmyvEak&si=Bjqz4VSNceqcA2xx
+https://youtube.com/playlist?list=OLAK5uy_mTqDdZMfQMa7_PQ_XkA53RI4Dojvo3tiY&si=YCuDrBy_Ea4PXDle
+https://youtube.com/playlist?list=OLAK5uy_m5Z94CWieuslYRGeVKhzO1jyW6hcZJ4x4&si=XmrXOxywFvb1GVNW
+https://youtube.com/playlist?list=OLAK5uy_lRdzGKvuenqQAnspsk8LsswwAduYy4dr8&si=89Y-_3pD75rMaTxS
+https://youtube.com/playlist?list=OLAK5uy_m4lOn8HJoLfTETxg2d6QouxcQd3nM4Gf0&si=_uZa6IAVpxEVGZTJ
+https://youtube.com/playlist?list=OLAK5uy_k2FivlV4BFfc5fGkDXmmt_gTGAqhN00YE&si=0Aw8uUVsFb5_QBPt
+https://youtube.com/playlist?list=OLAK5uy_kXUSXDVkCcqggfSIANQ04RzgV22bZuAL8&si=X9caChzFHRcGXmgC
